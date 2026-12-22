@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+    <asset>
+        <contributor>
+            <authoring_tool>CINEMA4D 15.064 COLLADA Exporter</authoring_tool>
+        </contributor>
+        <created>2019-03-24T20:38:37Z</created>
+        <modified>2019-03-24T20:38:37Z</modified>
+        <unit meter="0.01" name="centimeter"/>
+        <up_axis>Y_UP</up_axis>
+    </asset>
+    <library_images>
+        <image id="ID5">
+            <init_from>windSS00.png</init_from>
+        </image>
+    </library_images>
+    <library_effects>
+        <effect id="ID4">
+            <profile_COMMON>
+                <newparam sid="ID6">
+                    <surface type="2D">
+                        <init_from>ID5</init_from>
+                    </surface>
+                </newparam>
+                <newparam sid="ID7">
+                    <sampler2D>
+                        <source>ID6</source>
+                    </sampler2D>
+                </newparam>
+                <technique sid="COMMON">
+                    <blinn>
+                        <diffuse>
+                            <texture texture="ID7" texcoord="UVSET0"/>
+                        </diffuse>
+                    </blinn>
+                </technique>
+            </profile_COMMON>
+        </effect>
+    </library_effects>
+    <library_materials>
+        <material id="ID3" name="m0">
+            <instance_effect url="#ID4"/>
+        </material>
+    </library_materials>
+    <library_geometries>
+        <geometry id="ID10">
+            <mesh>
+                <source id="ID11">
+                    <float_array id="ID12" count="126">-610.555 -150 -443.594 0 0 -0 -233.211 -150 -717.75 -233.211 -150 -717.75 -373.138 -400 -1148.4 -373.138 -400 -1148.4 -976.888 -400 -709.751 -976.888 -400 -709.751 233.211 -150 -717.75 233.211 -150 -717.75 373.138 -400 -1148.4 373.138 -400 -1148.4 610.555 -150 -443.594 610.555 -150 -443.594 976.888 -400 -709.751 976.888 -400 -709.751 754.688 -150 -0 1207.5 -400 -0 1207.5 -400 -0 754.688 -150 -0 610.555 -150 443.594 976.888 -400 709.751 976.888 -400 709.751 610.555 -150 443.594 0 0 -0 233.211 -150 717.75 233.211 -150 717.75 373.138 -400 1148.4 373.138 -400 1148.4 -233.211 -150 717.75 -233.211 -150 717.75 -373.138 -400 1148.4 -373.138 -400 1148.4 -610.555 -150 443.594 -610.555 -150 443.594 -976.888 -400 709.751 -976.888 -400 709.751 -754.688 -150 -0 -754.688 -150 -0 -1207.5 -400 -0 -1207.5 -400 -0 -610.555 -150 -443.594</float_array>
+                    <technique_common>
+                        <accessor count="42" source="#ID12" stride="3">
+                            <param name="X" type="float"/>
+                            <param name="Y" type="float"/>
+                            <param name="Z" type="float"/>
+                        </accessor>
+                    </technique_common>
+                </source>
+                <source id="ID13">
+                    <float_array id="ID14" count="144">0.120241 0.978853 -0.165498 0.210356 0.933768 -0.289531 0.23953 0.9132 -0.329685 0.295099 0.864837 -0.406169 0.194555 0.978853 0.0632146 0.340364 0.933768 0.110591 0.387568 0.9132 0.125928 0.477481 0.864837 0.155143 0.477481 0.864837 0.155143 -0.194555 0.978853 0.0632146 -0.340364 0.933768 0.110591 -0.387568 0.9132 0.125928 -0.477481 0.864837 0.155143 -0.477481 0.864837 0.155143 -0.120241 0.978853 -0.165498 -0.210356 0.933768 -0.289531 -0.23953 0.913199 -0.329685 -0.295099 0.864837 -0.406169 -0.295099 0.864837 -0.406169 -0.120241 0.978853 0.165498 -0.210356 0.933768 0.289531 -0.23953 0.9132 0.329685 -0.295099 0.864837 0.406169 0.194555 0.978853 -0.0632146 0.340364 0.933768 -0.110591 0.387568 0.9132 -0.125928 0.477481 0.864837 -0.155143 0.477481 0.864837 -0.155143 0 0.978853 0.204567 0 0.933768 0.357879 0 0.9132 0.407513 0 0.864837 0.502053 0 0.864837 0.502053 0 0.978853 -0.204567 0 0.933768 -0.357879 0 0.9132 -0.407513 0 0.864837 -0.502053 0 0.864837 -0.502053 0.120241 0.978853 0.165498 0.210356 0.933768 0.289531 0.23953 0.913199 0.329685 0.295099 0.864837 0.406169 0.295099 0.864837 0.406169 -0.194555 0.978853 -0.0632146 -0.387568 0.913199 -0.125928 -0.340364 0.933768 -0.110591 -0.477481 0.864837 -0.155143 -0.477481 0.864837 -0.155143</float_array>
+                    <technique_common>
+                        <accessor count="48" source="#ID14" stride="3">
+                            <param name="X" type="float"/>
+                            <param name="Y" type="float"/>
+                            <param name="Z" type="float"/>
+                        </accessor>
+                    </technique_common>
+                </source>
+                <source id="ID15">
+                    <float_array id="ID16" count="10">0.503232 0.992218 0.814817 0.402552 0.191647 0.402552 0.995802 0.00300097 0.01066 0.00300097</float_array>
+                    <technique_common>
+                        <accessor count="5" source="#ID16" stride="2">
+                            <param name="S" type="float"/>
+                            <param name="T" type="float"/>
+                        </accessor>
+                    </technique_common>
+                </source>
+                <vertices id="ID17">
+                    <input semantic="POSITION" source="#ID11"/>
+                </vertices>
+                <triangles count="30" material="Material1">
+                    <input offset="0" semantic="VERTEX" source="#ID17"/>
+                    <input offset="1" semantic="NORMAL" source="#ID13"/>
+                    <input offset="2" semantic="TEXCOORD" source="#ID15" set="0"/>
+                    <p>13 2 2 8 1 1 1 0 0 8 1 1 13 2 2 11 3 3 14 3 4 11 3 3 13 2 2 20 6 2 19 5 1 1 4 0 19 5 1 20 6 2 18 7 3 21 8 4 18 7 3 20 6 2 38 11 2 33 10 1 24 9 0 33 10 1 38 11 2 36 12 3 39 13 4 36 12 3 38 11 2 3 16 2 0 15 1 1 14 0 0 15 1 3 16 2 7 17 3 4 18 4 7 17 3 3 16 2 34 21 2 29 20 1 24 19 0 29 20 1 34 21 2 32 22 3 35 22 4 32 22 3 34 21 2 16 25 2 12 24 1 1 23 0 12 24 1 16 25 2 15 26 3 17 27 4 15 26 3 16 25 2 30 30 2 25 29 1 24 28 0 25 29 1 30 30 2 28 31 3 31 32 4 28 31 3 30 30 2 9 35 2 2 34 1 1 33 0 2 34 1 9 35 2 5 36 3 10 37 4 5 36 3 9 35 2 26 40 2 23 39 1 24 38 0 23 39 1 26 40 2 22 41 3 27 42 4 22 41 3 26 40 2 41 45 2 37 44 1 24 43 0 37 44 1 41 45 2 6 46 4 40 47 3 37 44 1 6 46 4</p>
+                </triangles>
+            </mesh>
+        </geometry>
+    </library_geometries>
+    <library_visual_scenes>
+        <visual_scene id="ID8">
+            <node id="ID9" name="n0b0">
+                <translate sid="translate">0 0 -0</translate>
+                <rotate sid="rotateY">0 1 0 -0</rotate>
+                <rotate sid="rotateX">1 0 0 0</rotate>
+                <rotate sid="rotateZ">0 0 1 -0</rotate>
+                <scale sid="scale">1 1 1</scale>
+                <instance_geometry url="#ID10">
+                    <bind_material>
+                        <technique_common>
+                            <instance_material symbol="Material1" target="#ID3">
+                                <bind_vertex_input semantic="UVSET0" input_semantic="TEXCOORD" input_set="0"/>
+                            </instance_material>
+                        </technique_common>
+                    </bind_material>
+                </instance_geometry>
+            </node>
+        </visual_scene>
+    </library_visual_scenes>
+    <scene>
+        <instance_visual_scene url="#ID8"/>
+    </scene>
+</COLLADA>

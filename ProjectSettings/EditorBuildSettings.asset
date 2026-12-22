@@ -1,0 +1,137 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Level1.unity
+    guid: e199dab8e4777fa4ba7ea15ab45af35e
+  - enabled: 1
+    path: Assets/Scenes/Bomb-omb BattleField.unity
+    guid: c0c5589365f280c4db74c40c4eb1dec4
+  - enabled: 1
+    path: Assets/Scenes/Castle.unity
+    guid: 5e42351d874a5934b845d298cc44f404
+  - enabled: 1
+    path: Assets/Scenes/Secret Slide.unity
+    guid: cde12570c3f979441b7e7566f9245a8d
+  - enabled: 1
+    path: Assets/Scenes/Royal Raceway.unity
+    guid: 77f76ea60c3b7e540af3498a152e9b16
+  - enabled: 1
+    path: Assets/Scenes/Nintendo Consoles.unity
+    guid: 8ea422d8725f59a4b811e807063e2a24
+  - enabled: 1
+    path: Assets/Scenes/Wet-Dry World.unity
+    guid: 034e933d56810d941af42225a2a0771f
+  - enabled: 1
+    path: Assets/Scenes/Mario Kart 8 Rainbow Raod.unity
+    guid: 6ff9ddc09cf95684680d8e2dc8e8167e
+  - enabled: 1
+    path: Assets/Scenes/Bianco Hills.unity
+    guid: b87bd101ae5cd6f4b902d04a6eb4ff06
+  - enabled: 1
+    path: Assets/Scenes/Ricco Harbor.unity
+    guid: 2c54a8f6ab418b04aaa4b766459df7b4
+  - enabled: 1
+    path: Assets/Scenes/low poly ricco harbor.unity
+    guid: 2e4f123346bba9c4fab1ed1a906fa46d
+  - enabled: 1
+    path: Assets/Scenes/Coconut Mall Maze!.unity
+    guid: 0a02943015fea084389ad0764d6e472b
+  - enabled: 1
+    path: Assets/Scenes/F-Zero.unity
+    guid: c8afb6b1c4a3b274da6f5d8af44ea8ad
+  - enabled: 1
+    path: Assets/Scenes/N64 Rainbow Road.unity
+    guid: 4c8f51f482817f648884801651a3adc9
+  - enabled: 1
+    path: Assets/Scenes/The ultimate rainbow road.unity
+    guid: 723b1a2dda2c84b4ea4cc2b72f6f8956
+  - enabled: 1
+    path: Assets/Scenes/WinLevel.unity
+    guid: 6151ab13cb50ec648a2147dc3a2f99a1
+  - enabled: 1
+    path: Assets/Scenes/Top Secret Area.unity
+    guid: 18394b916b213ad499a70f4b9857d5a4
+  - enabled: 0
+    path: Assets/Scenes/Level5.unity
+    guid: af59f492e33dff849aa82b335a0dae22
+  - enabled: 0
+    path: Assets/Scenes/Level6.unity
+    guid: 6e0b518c831275f46be8d1958cf3a335
+  - enabled: 0
+    path: Assets/Scenes/Level7.unity
+    guid: 755411c4ce1a53e41956c7a80b704e78
+  - enabled: 0
+    path: Assets/Scenes/Level8.unity
+    guid: e2264016215cc2147ac23a649efd484c
+  - enabled: 0
+    path: Assets/Scenes/Level9.unity
+    guid: 2d007dfd20e836442b7e8f2c901b92f9
+  - enabled: 0
+    path: Assets/Scenes/Level10.unity
+    guid: 0f830747b2345a540b40d2ac88bf32f5
+  - enabled: 0
+    path: Assets/Scenes/Level11.unity
+    guid: 24075a88d1052b74ebde213e91bdc6d9
+  - enabled: 0
+    path: Assets/Scenes/Level12.unity
+    guid: ee4a911daf8155f44b52cfbac3cc8779
+  - enabled: 0
+    path: Assets/Scenes/Level13.unity
+    guid: 72e42a655bd70654f97439c573928cc2
+  - enabled: 0
+    path: Assets/Scenes/Level1+.unity
+    guid: 93968c04610c2e14a8c4eae32a979217
+  - enabled: 0
+    path: Assets/Scenes/Level2+.unity
+    guid: 7a111c73028e39748a74311ae189a18b
+  - enabled: 0
+    path: Assets/Scenes/Level3+.unity
+    guid: 7ce42bee4e1e4b44d9d0eaadb4f70611
+  - enabled: 0
+    path: Assets/Scenes/Level4+.unity
+    guid: 07b7691fc596b9b46836e68424e559b1
+  - enabled: 0
+    path: Assets/Scenes/Level5+.unity
+    guid: c68560f8810f034499bcfcd90d0fc95d
+  - enabled: 0
+    path: Assets/Scenes/Level6+.unity
+    guid: 74ce4f1594da06240b39270f1226c1c6
+  - enabled: 0
+    path: Assets/Scenes/Level7+.unity
+    guid: ff5bed7418d16fd4097f2a94119ba57c
+  - enabled: 0
+    path: Assets/Scenes/Level8+.unity
+    guid: 22b0a61bafe5c064b9d58554aabcc7d6
+  - enabled: 0
+    path: Assets/Scenes/Level9+.unity
+    guid: 80a903b6c2a2f2541ae5e2fef569c62d
+  - enabled: 0
+    path: Assets/Scenes/Level10+.unity
+    guid: b4c653016471e0340badcbf32f6d8bac
+  - enabled: 0
+    path: Assets/Scenes/Level11+.unity
+    guid: e1b6917908968b64d9ba6ba170edd51a
+  - enabled: 0
+    path: Assets/Scenes/Level12+.unity
+    guid: 6dc155832bed8b24b836bd38a764d54d
+  - enabled: 0
+    path: Assets/Scenes/Level13+.unity
+    guid: 8ed7f770c006d3e4d8d2fb237044f078
+  - enabled: 0
+    path: Assets/Scenes/Level14J.unity
+    guid: 94feb32508129e34f93d37d20b141dc5
+  - enabled: 0
+    path: Assets/Scenes/Level15J.unity
+    guid: 7b162c8058ae0fa459068f46ca64feaa
+  - enabled: 0
+    path: Assets/Scenes/Level16J.unity
+    guid: ba7962c1c9598784582c333264982717
+  - enabled: 0
+    path: Assets/Scenes/Level17J.unity
+    guid: 6a6127c99ce442e4d81552a2cbe57bd9
+  m_configObjects: {}
